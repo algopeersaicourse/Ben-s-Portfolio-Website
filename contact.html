@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - Ben's Personal Portfolio</title>
+    <meta name="description" content="Get in touch with Ben. Email, GitHub, and contact form." />
+    <meta property="og:title" content="Contact - Ben's Personal Portfolio" />
+    <meta property="og:description" content="Get in touch with Ben. Email, GitHub, and contact form." />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Header / Navigation (3-Zone Top Bar Contract) -->
+    <header class="site-header">
+      <div class="container header-container">
+        <!-- Zone 1: Name / Brand Wordmark -->
+        <a href="index.html" class="brand-mark">Ben's Personal Portfolio</a>
+
+        <!-- Zone 2: Simple Nav Links -->
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="index.html#featured" class="nav-link">Featured</a>
+          <a href="index.html#projects" class="nav-link">Projects</a>
+          <a href="about-me.html" class="nav-link">About Me</a>
+          <a href="contact.html" class="nav-link active">Contact</a>
+        </nav>
+
+        <!-- Zone 3: Primary Header Action -->
+        <div class="header-action">
+          <a href="mailto:[Your Email]" class="btn btn-primary btn-sm">Direct Email</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Page Hero Header -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">Get In Touch</p>
+            <h1 class="section-title">Let's Connect</h1>
+            <p class="section-subtitle">Whether you have a question, an opportunity, or just want to say hello, feel free to reach out.</p>
+          </div>
+
+          <div class="contact-grid">
+            <!-- Contact Information Panel -->
+            <div class="contact-info-panel">
+              <!-- Email Card -->
+              <div class="contact-detail-card">
+                <div class="contact-icon-box">
+                  <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="contact-detail-label">Email Address</p>
+                  <p class="contact-detail-value">
+                    <a href="mailto:[Your Email]">Email: [Your Email]</a>
+                  </p>
+                </div>
+              </div>
+
+              <!-- GitHub Card -->
+              <div class="contact-detail-card">
+                <div class="contact-icon-box">
+                  <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="contact-detail-label">Code Repository</p>
+                  <p class="contact-detail-value">
+                    <a href="[Your GitHub URL]" target="_blank" rel="noopener noreferrer">GitHub: [Your GitHub URL]</a>
+                  </p>
+                </div>
+              </div>
+
+              <!-- Location / Availability Card -->
+              <div class="contact-detail-card">
+                <div class="contact-icon-box">
+                  <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="contact-detail-label">Location &amp; Timezone</p>
+                  <p class="contact-detail-value">[Your City, Country / Timezone]</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Contact Message Form -->
+            <div class="contact-form-wrapper">
+              <form class="contact-form" action="#" method="post">
+                <div class="form-group">
+                  <label for="name" class="form-label">Name</label>
+                  <input type="text" id="name" name="name" class="form-input" placeholder="[Your Name]" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="email" class="form-label">Email</label>
+                  <input type="email" id="email" name="email" class="form-input" placeholder="[Your Email]" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="subject" class="form-label">Subject</label>
+                  <input type="text" id="subject" name="subject" class="form-input" placeholder="[Subject]" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea id="message" name="message" class="form-textarea" placeholder="[Your Message]" rows="5" required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%;">
+                  [Send Message]
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <p class="footer-brand-name">Ben's Personal Portfolio</p>
+            <p class="footer-brand-desc">Personal portfolio website built with pure semantic HTML &amp; modern CSS.</p>
+          </div>
+
+          <div class="footer-links-group">
+            <div class="footer-links-col">
+              <span class="footer-col-title">Navigation</span>
+              <a href="index.html" class="footer-link">Home</a>
+              <a href="index.html#featured" class="footer-link">Featured</a>
+              <a href="index.html#projects" class="footer-link">Projects</a>
+              <a href="about-me.html" class="footer-link">About Me</a>
+              <a href="contact.html" class="footer-link">Contact</a>
+            </div>
+
+            <div class="footer-links-col">
+              <span class="footer-col-title">Connect</span>
+              <a href="[Your GitHub URL]" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+              <a href="mailto:[Your Email]" class="footer-link">Email</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 Ben. All rights reserved.</p>
+          <p><a href="[Your GitHub URL]" target="_blank" rel="noopener noreferrer">GitHub: [Your GitHub URL]</a></p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

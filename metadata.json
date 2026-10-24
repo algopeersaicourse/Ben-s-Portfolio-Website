@@ -1,0 +1,6 @@
+{
+  "name": "Ben's Portfolio",
+  "description": "A multi-page personal portfolio website built with pure semantic HTML and CSS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

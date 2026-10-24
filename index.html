@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ben's Personal Portfolio</title>
+    <meta name="description" content="Ben's Personal Portfolio. Featured projects, skills, creative bio, and contact information." />
+    <meta property="og:title" content="Ben's Personal Portfolio" />
+    <meta property="og:description" content="Ben's Personal Portfolio. Featured projects, skills, creative bio, and contact information." />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- 1. Header / Navigation (3-Zone Top Bar Contract) -->
+    <header class="site-header">
+      <div class="container header-container">
+        <!-- Zone 1: Name / Brand Wordmark -->
+        <a href="index.html" class="brand-mark">Ben's Personal Portfolio</a>
+
+        <!-- Zone 2: Simple Nav Links -->
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <a href="index.html" class="nav-link active">Home</a>
+          <a href="#featured" class="nav-link">Featured</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="about-me.html" class="nav-link">About Me</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+        <!-- Zone 3: Primary Header Action -->
+        <div class="header-action">
+          <a href="contact.html" class="btn btn-primary btn-sm">Get in Touch</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero / Introduction -->
+      <section class="section" id="intro">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">Portfolio & Works</p>
+            <h1 class="section-title">Hello, I'm Ben.</h1>
+            <p class="section-subtitle">[A brief tagline summarizing your discipline, passion, or core focus in design and engineering]</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Featured Project Banner (One large highlighted project) -->
+      <section class="section" id="featured">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">Spotlight</p>
+            <h2 class="section-title">Featured Project</h2>
+          </div>
+
+          <article class="featured-project">
+            <div class="featured-grid">
+              <!-- Featured Project Image Placeholder -->
+              <div class="featured-image-wrapper">
+                <div class="media-placeholder">
+                  <svg class="media-placeholder-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <rect x="3" y="3" width="18" height="18" rx="2" stroke-width="1.5"></rect>
+                    <circle cx="8.5" cy="8.5" r="1.5" stroke-width="1.5"></circle>
+                    <path d="M21 15l-5-5L5 21" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                  <span class="media-placeholder-label">[Project Image]</span>
+                  <span class="media-placeholder-hint">Replace with &lt;img src="path/to/featured.jpg" alt="[Project Title]" /&gt;</span>
+                </div>
+              </div>
+
+              <!-- Featured Project Details -->
+              <div class="featured-content">
+                <span class="featured-badge">Featured Case Study</span>
+                <h3 class="featured-title">[Project Title]</h3>
+                <p class="featured-description">[Short description: A comprehensive overview of the featured project, explaining the primary problem solved, core features implemented, and measurable results achieved.]</p>
+
+                <div class="featured-meta">
+                  <p class="tech-stack-label">Technologies Used</p>
+                  <p class="tech-stack-value">[Technologies used]</p>
+                </div>
+
+                <div class="btn-group">
+                  <a href="#" class="btn btn-primary" aria-label="View live application for [Project Title]">[View Live App]</a>
+                  <a href="#" class="btn btn-secondary" aria-label="View source code for [Project Title]">[View Code]</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 3. Projects Section (Grid of 10 empty project cards) -->
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">Archive</p>
+            <h2 class="section-title">More Projects</h2>
+            <p class="section-subtitle">A curated collection of selected works and experimental builds.</p>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project Card 1 -->
+            <article class="project-card">
+              <div class="project-card-image">
+                <div class="media-placeholder">
+                  <svg class="media-placeholder-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <rect x="3" y="3" width="18" height="18" rx="2" stroke-width="1.5"></rect>
+                    <circle cx="8.5" cy="8.5" r="1.5" stroke-width="1.5"></circle>
+                    <path d="M21 15l-5-5L5 21" stroke-width="1.5" stroke-linecap="round"></path>
+                  </svg>
+                  <span class="media-placeholder-label">[Project Image]</span>
+                </div>
+              </div>
+              <div class="project-card-body">
+                <span class="project-card-index">01</span>
+                <h3 class="project-card-title">[Project Title]</h3>
+                <p class="project-card-description">[Short description]</p>
+                <div class="project-card-tech">
+                  <p class="tech-stack-label">Technologies</p>
+                  <p class="tech-stack-value">[Technologies used]</p>
+                </div>
+                <div class="project-card-actions">
+                  <a href="#" class="btn btn-primary btn-sm">[View Live App]</a>
+                  <a href="#" class="btn btn-secondary btn-sm">[View Code]</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project Card 2 -->
+            <article class="project-card">
+              <div class="project-card-image">
+                <div class="media-placeholder">
+                  <svg class="media-placeholder-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <rect x="3" y="3" width="18" height="18" rx="2" stroke-width="1.5"></rect>
+                    <circle cx="8.5" cy="8.5" r="1.5" stroke-width="1.5"></circle>
+                    <path d="M21 15l-5-5L5 21" stroke-width="1.5" stroke-linecap="round"></path>
+                  </svg>
+                  <span class="media-placeholder-label">[Project Image]</span>
+                </div>
+              </div>
+              <div class="project-card-body">
+                <span class="project-card-index">02</span>
+                <h3 class="project-card-title">[Project Title]</h3>
+                <p class="project-card-description">[Short description]</p>
+                <div class="project-card-tech">
+                  <p class="tech-stack-label">Technologies</p>
+                  <p class="tech-stack-value">[Technologies used]</p>
+                </div>
+                <div class="project-card-actions">
+                  <a href="#" class="btn btn-primary btn-sm">[View Live App]</a>
+                  <a href="#" class="btn btn-secondary btn-sm">[View Code]</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project Card 3 -->
+            <article class="project-card">
+              <div class="project-card-image">
+                <div class="media-placeholder">
+                  <svg class="media-placeholder-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <rect x="3" y="3" width="18" height="18" rx="2" stroke-width="1.5"></rect>
+                    <circle cx="8.5" cy="8.5" r="1.5" stroke-width="1.5"></circle>
+                    <path d="M21 15l-5-5L5 21" stroke-width="1.5" stroke-linecap="round"></path>
+                  </svg>
+                  <span class="media-placeholder-label">[Project Image]</span>
+                </div>
+              </div>
+              <div class="project-card-body">
+                <span class="project-card-index">03</span>
+                <h3 class="project-card-title">[Project Title]</h3>
+                <p class="project-card-description">[Short description]</p>
+                <div class="project-card-tech">
+                  <p class="tech-stack-label">Technologies</p>
+                  <p class="tech-stack-value">[Technologies used]</p>
+                </div>
+                <div class="project-card-actions">
+                  <a href="#" class="btn btn-primary btn-sm">[View Live App]</a>
+                  <a href="#" class="btn btn-secondary btn-sm">[View Code]</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project Card 4 -->
+            <article class="project-card">
+              <div class="project-card-image">
+                <div class="media-placeholder">
+                  <svg class="media-placeholder-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <rect x="3" y="3" width="18" height="18" rx="2" stroke-width="1.5"></rect>
+                    <circle cx="8.5" cy="8.5" r="1.5" stroke-width="1.5"></circle>
+                    <path d="M21 15l-5-5L5 21" stroke-width="1.5" stroke-linecap="round"></path>
+                  </svg>
+                  <span class="media-placeholder-label">[Project Image]</span>
+                </div>
+              </div>
+              <div class="project-card-body">
+                <span class="project-card-index">04</span>
+                <h3 class="project-card-title">[Project Title]</h3>
+                <p class="project-card-description">[Short description]</p>
+                <div class="project-card-tech">
+                  <p class="tech-stack-label">Technologies</p>
+                  <p class="tech-stack-value">[Technologies used]</p>
+                </div>
+                <div class="project-card-actions">
+                  <a href="#" class="btn btn-primary btn-sm">[View Live App]</a>
+                  <a href="#" class="btn btn-secondary btn-sm">[View Code]</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project Card 5 -->
+            <article class="project-card">
+              <div class="project-card-image">
+                <div class="media-placeholder">
+                  <svg class="media-placeholder-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <rect x="3" y="3" width="18" height="18" rx="2" stroke-width="1.5"></rect>
+                    <circle cx="8.5" cy="8.5" r="1.5" stroke-width="1.5"></circle>
+                    <path d="M21 15l-5-5L5 21" stroke-width="1.5" stroke-linecap="round"></path>
+                  </svg>
+                  <span class="media-placeholder-label">[Project Image]</span>
+                </div>
+              </div>
+              <div class="project-card-body">
+                <span class="project-card-index">05</span>
+                <h3 class="project-card-title">[Project Title]</h3>
+                <p class="project-card-description">[Short description]</p>
+                <div class="project-card-tech">
+                  <p class="tech-stack-label">Technologies</p>
+                  <p class="tech-stack-value">[Technologies used]</p>
+                </div>
+                <div class="project-card-actions">
+                  <a href="#" class="btn btn-primary btn-sm">[View Live App]</a>
+                  <a href="#" class="btn btn-secondary btn-sm">[View Code]</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project Card 6 -->
+            <article class="project-card">
+              <div class="project-card-image">
+                <div class="media-placeholder">
+                  <svg class="media-placeholder-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <rect x="3" y="3" width="18" height="18" rx="2" stroke-width="1.5"></rect>
+                    <circle cx="8.5" cy="8.5" r="1.5" stroke-width="1.5"></circle>
+                    <path d="M21 15l-5-5L5 21" stroke-width="1.5" stroke-linecap="round"></path>
+                  </svg>
+                  <span class="media-placeholder-label">[Project Image]</span>
+                </div>
+              </div>
+              <div class="project-card-body">
+                <span class="project-card-index">06</span>
+                <h3 class="project-card-title">[Project Title]</h3>
+                <p class="project-card-description">[Short description]</p>
+                <div class="project-card-tech">
+                  <p class="tech-stack-label">Technologies</p>
+                  <p class="tech-stack-value">[Technologies used]</p>
+                </div>
+                <div class="project-card-actions">
+                  <a href="#" class="btn btn-primary btn-sm">[View Live App]</a>
+                  <a href="#" class="btn btn-secondary btn-sm">[View Code]</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project Card 7 -->
+            <article class="project-card">
+              <div class="project-card-image">
+                <div class="media-placeholder">
+                  <svg class="media-placeholder-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <rect x="3" y="3" width="18" height="18" rx="2" stroke-width="1.5"></rect>
+                    <circle cx="8.5" cy="8.5" r="1.5" stroke-width="1.5"></circle>
+                    <path d="M21 15l-5-5L5 21" stroke-width="1.5" stroke-linecap="round"></path>
+                  </svg>
+                  <span class="media-placeholder-label">[Project Image]</span>
+                </div>
+              </div>
+              <div class="project-card-body">
+                <span class="project-card-index">07</span>
+                <h3 class="project-card-title">[Project Title]</h3>
+                <p class="project-card-description">[Short description]</p>
+                <div class="project-card-tech">
+                  <p class="tech-stack-label">Technologies</p>
+                  <p class="tech-stack-value">[Technologies used]</p>
+                </div>
+                <div class="project-card-actions">
+                  <a href="#" class="btn btn-primary btn-sm">[View Live App]</a>
+                  <a href="#" class="btn btn-secondary btn-sm">[View Code]</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project Card 8 -->
+            <article class="project-card">
+              <div class="project-card-image">
+                <div class="media-placeholder">
+                  <svg class="media-placeholder-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <rect x="3" y="3" width="18" height="18" rx="2" stroke-width="1.5"></rect>
+                    <circle cx="8.5" cy="8.5" r="1.5" stroke-width="1.5"></circle>
+                    <path d="M21 15l-5-5L5 21" stroke-width="1.5" stroke-linecap="round"></path>
+                  </svg>
+                  <span class="media-placeholder-label">[Project Image]</span>
+                </div>
+              </div>
+              <div class="project-card-body">
+                <span class="project-card-index">08</span>
+                <h3 class="project-card-title">[Project Title]</h3>
+                <p class="project-card-description">[Short description]</p>
+                <div class="project-card-tech">
+                  <p class="tech-stack-label">Technologies</p>
+                  <p class="tech-stack-value">[Technologies used]</p>
+                </div>
+                <div class="project-card-actions">
+                  <a href="#" class="btn btn-primary btn-sm">[View Live App]</a>
+                  <a href="#" class="btn btn-secondary btn-sm">[View Code]</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project Card 9 -->
+            <article class="project-card">
+              <div class="project-card-image">
+                <div class="media-placeholder">
+                  <svg class="media-placeholder-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <rect x="3" y="3" width="18" height="18" rx="2" stroke-width="1.5"></rect>
+                    <circle cx="8.5" cy="8.5" r="1.5" stroke-width="1.5"></circle>
+                    <path d="M21 15l-5-5L5 21" stroke-width="1.5" stroke-linecap="round"></path>
+                  </svg>
+                  <span class="media-placeholder-label">[Project Image]</span>
+                </div>
+              </div>
+              <div class="project-card-body">
+                <span class="project-card-index">09</span>
+                <h3 class="project-card-title">[Project Title]</h3>
+                <p class="project-card-description">[Short description]</p>
+                <div class="project-card-tech">
+                  <p class="tech-stack-label">Technologies</p>
+                  <p class="tech-stack-value">[Technologies used]</p>
+                </div>
+                <div class="project-card-actions">
+                  <a href="#" class="btn btn-primary btn-sm">[View Live App]</a>
+                  <a href="#" class="btn btn-secondary btn-sm">[View Code]</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project Card 10 -->
+            <article class="project-card">
+              <div class="project-card-image">
+                <div class="media-placeholder">
+                  <svg class="media-placeholder-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <rect x="3" y="3" width="18" height="18" rx="2" stroke-width="1.5"></rect>
+                    <circle cx="8.5" cy="8.5" r="1.5" stroke-width="1.5"></circle>
+                    <path d="M21 15l-5-5L5 21" stroke-width="1.5" stroke-linecap="round"></path>
+                  </svg>
+                  <span class="media-placeholder-label">[Project Image]</span>
+                </div>
+              </div>
+              <div class="project-card-body">
+                <span class="project-card-index">10</span>
+                <h3 class="project-card-title">[Project Title]</h3>
+                <p class="project-card-description">[Short description]</p>
+                <div class="project-card-tech">
+                  <p class="tech-stack-label">Technologies</p>
+                  <p class="tech-stack-value">[Technologies used]</p>
+                </div>
+                <div class="project-card-actions">
+                  <a href="#" class="btn btn-primary btn-sm">[View Live App]</a>
+                  <a href="#" class="btn btn-secondary btn-sm">[View Code]</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. About / Bio Section (Placed after projects) -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">Biography</p>
+            <h2 class="section-title">About Me</h2>
+          </div>
+
+          <div class="bio-wrapper">
+            <div class="bio-content">
+              <p class="bio-lead">[Your short intro: Write a compelling two-to-three sentence opening introducing who you are, your core technical philosophy, and what you build.]</p>
+              <p class="bio-text">[Your detailed bio: Elaborate on your engineering background, favorite problem spaces, architectural principles, and the types of projects or teams you love collaborating with.]</p>
+              <div class="bio-link-group">
+                <a href="about-me.html" class="btn btn-secondary">Discover More Fun Facts & Hobbies &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Skills Section (10 Skill Tags) -->
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">Capabilities</p>
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-subtitle">Core proficiencies, toolchains, and specialized domains.</p>
+          </div>
+
+          <div class="skills-grid">
+            <div class="skill-tag">
+              <span class="skill-label">[Skill 1]</span>
+              <span class="skill-index">01</span>
+            </div>
+            <div class="skill-tag">
+              <span class="skill-label">[Skill 2]</span>
+              <span class="skill-index">02</span>
+            </div>
+            <div class="skill-tag">
+              <span class="skill-label">[Skill 3]</span>
+              <span class="skill-index">03</span>
+            </div>
+            <div class="skill-tag">
+              <span class="skill-label">[Skill 4]</span>
+              <span class="skill-index">04</span>
+            </div>
+            <div class="skill-tag">
+              <span class="skill-label">[Skill 5]</span>
+              <span class="skill-index">05</span>
+            </div>
+            <div class="skill-tag">
+              <span class="skill-label">[Skill 6]</span>
+              <span class="skill-index">06</span>
+            </div>
+            <div class="skill-tag">
+              <span class="skill-label">[Skill 7]</span>
+              <span class="skill-index">07</span>
+            </div>
+            <div class="skill-tag">
+              <span class="skill-label">[Skill 8]</span>
+              <span class="skill-index">08</span>
+            </div>
+            <div class="skill-tag">
+              <span class="skill-label">[Skill 9]</span>
+              <span class="skill-index">09</span>
+            </div>
+            <div class="skill-tag">
+              <span class="skill-label">[Skill 10]</span>
+              <span class="skill-index">10</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 8. Footer (Contact links including GitHub) -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <p class="footer-brand-name">Ben's Personal Portfolio</p>
+            <p class="footer-brand-desc">Personal portfolio website built with pure semantic HTML &amp; modern CSS.</p>
+          </div>
+
+          <div class="footer-links-group">
+            <div class="footer-links-col">
+              <span class="footer-col-title">Navigation</span>
+              <a href="index.html" class="footer-link">Home</a>
+              <a href="#featured" class="footer-link">Featured</a>
+              <a href="#projects" class="footer-link">Projects</a>
+              <a href="about-me.html" class="footer-link">About Me</a>
+              <a href="contact.html" class="footer-link">Contact</a>
+            </div>
+
+            <div class="footer-links-col">
+              <span class="footer-col-title">Connect</span>
+              <a href="[Your GitHub URL]" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+              <a href="mailto:[Your Email]" class="footer-link">Email</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 Ben. All rights reserved.</p>
+          <p><a href="[Your GitHub URL]" target="_blank" rel="noopener noreferrer">GitHub: [Your GitHub URL]</a></p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Automatically position the active blue line under Featured, Projects, or Home as you scroll/navigate
+      (function() {
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.main-nav .nav-link');
+        if (!sections.length || !navLinks.length) return;
+
+        function updateActiveNav() {
+          const scrollPosition = window.scrollY + 140;
+          let activeId = '';
+
+          sections.forEach(function(section) {
+            const top = section.offsetTop;
+            const height = section.offsetHeight;
+            if (scrollPosition >= top && scrollPosition < top + height) {
+              activeId = section.getAttribute('id');
+            }
+          });
+
+          if (window.scrollY < 200) {
+            activeId = 'intro';
+          }
+
+          navLinks.forEach(function(link) {
+            const href = link.getAttribute('href');
+            if (
+              (activeId === 'intro' && href === 'index.html') ||
+              (activeId && href === '#' + activeId)
+            ) {
+              link.classList.add('active');
+            } else if (href === 'index.html' || href.startsWith('#')) {
+              link.classList.remove('active');
+            }
+          });
+        }
+
+        window.addEventListener('scroll', updateActiveNav, { passive: true });
+        window.addEventListener('load', updateActiveNav);
+        window.addEventListener('hashchange', updateActiveNav);
+      })();
+    </script>
+  </body>
+</html>
